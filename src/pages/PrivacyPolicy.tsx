@@ -51,8 +51,8 @@ export default function PrivacyPolicy() {
                 </li>
                 <li>
                   Tel.:{' '}
-                  <a href="tel:+48530181372" className="text-dark hover:underline">
-                    +48 530 181 372
+                  <a href="tel:+48536222652" className="text-dark hover:underline">
+                    +48 536 222 652
                   </a>
                 </li>
                 <li>Adres: ul. Książkowa 9F/405, 03-134 Warszawa</li>
@@ -373,8 +373,8 @@ export default function PrivacyPolicy() {
                 </li>
                 <li>
                   Tel.:{' '}
-                  <a href="tel:+48530181372" className="text-dark hover:underline">
-                    +48 530 181 372
+                  <a href="tel:+48536222652" className="text-dark hover:underline">
+                    +48 536 222 652
                   </a>
                 </li>
               </ul>

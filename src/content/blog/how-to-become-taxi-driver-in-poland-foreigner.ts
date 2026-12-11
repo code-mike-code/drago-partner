@@ -72,7 +72,7 @@ export const taxiDriverForeigner: Article = {
     {
       type: 'list',
       items: [
-        'Phone: +48 530 181 372 (UA / GR / RUS),',
+        'Phone: +48 536 222 652 (UA / GR / RUS),',
         'E-mail: biuro@dragopartner.pl,',
         'Address: Modlińska 310/312, office 2, 03-152 Warsaw (Fort Piontek),',
         'Office hours: Monday to Friday, 10:00–18:00.',

@@ -192,7 +192,7 @@ Articles live in `src/content/blog/<slug>.ts` as typed blocks (`h2`, `p`, `list`
 **Operator:** GB+ Spółka z ograniczoną odpowiedzialnością
 **NIP:** 5242881811
 **Address:** ul. Książkowa 9F/405, 03-134 Warszawa, Poland
-**Contact:** biuro@dragopartner.pl · +48 530 181 372
+**Contact:** biuro@dragopartner.pl · +48 536 222 652
 
 ---
 

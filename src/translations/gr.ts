@@ -181,7 +181,7 @@ export const gr = {
     ctaPrimary: 'შეავსე სააპლიკაციო ფორმა',
     ctaSecondary: 'დაჯავშნე ოფისში ვიზიტი',
     info: {
-      phone: '+48 530 181 372',
+      phone: '+48 536 222 652',
       phoneNote: 'UA / GR / RUS',
       email: 'biuro@dragopartner.pl',
       address: 'Modlińska 310/312 lok. 2, 03-152 Warszawa (Fort Piontek)',
@@ -229,9 +229,5 @@ export const gr = {
       terms: 'გამოყენების პირობები',
     },
     copyright: '© {year} Drago Partner. ყველა უფლება დაცულია.',
-    partner: {
-      heading: 'პარტნიორი',
-      description: 'Poland Radar — სიახლეები და სახელმძღვანელოები უცხოელებისთვის პოლონეთში, ხელმისაწვდომია ინგლისურად და სხვა ენებზე. ადგილობრივი სიახლეები და პრაქტიკული ინფორმაცია საცხოვრებელი ნებართვის, ჯანდაცვის, გადასახადების, სამუშაოს და ყოველდღიური ცხოვრების შესახებ.',
-    },
   },
 }

@@ -65,7 +65,7 @@ export default function Index() {
             "height": 80
           },
           "image": "https://dragopartner.pl/og-image.jpg",
-          "telephone": "+48530181372",
+          "telephone": "+48536222652",
           "email": "biuro@dragopartner.pl",
           "address": {
             "@type": "PostalAddress",

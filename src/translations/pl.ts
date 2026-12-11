@@ -188,7 +188,7 @@ export const pl = {
     ctaPrimary: 'Wypełnij formularz zgłoszeniowy',
     ctaSecondary: 'Zarezerwuj wizytę w biurze',
     info: {
-      phone: '+48 530 181 372',
+      phone: '+48 536 222 652',
       phoneNote: 'UA / GR / RUS',
       email: 'biuro@dragopartner.pl',
       address: 'Modlińska 310/312 lok. 2, 03-152 Warszawa (Fort Piontek)',
@@ -237,9 +237,5 @@ export const pl = {
       terms: 'Regulamin',
     },
     copyright: '© {year} Drago Partner. Wszelkie prawa zastrzeżone.',
-    partner: {
-      heading: 'Partner',
-      description: 'Poland Radar — wiadomości i poradniki dla obcokrajowców w Polsce, po angielsku i nie tylko. Lokalne newsy oraz praktyczne info o karcie pobytu, zdrowiu, podatkach, pracy i życiu codziennym.',
-    },
   },
 }
